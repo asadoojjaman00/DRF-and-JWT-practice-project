@@ -1,0 +1,31 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+env/
+venv/
+*.sqlite3
+
+# Django
+*.log
+*.pot
+*.pyc
+*.coverage
+*.egg
+*.egg-info/
+dist/
+build/
+staticfiles/
+media/
+
+# VSCode
+.vscode/
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+
+# Env / Secrets
+.env
